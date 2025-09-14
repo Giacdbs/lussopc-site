@@ -1,10 +1,11 @@
+# netlify.toml  (must be all lowercase)
 [build]
-  base    = "client"
-  command = "npm run build"
-  publish = "client/dist"
+  base    = "client"          # where your frontend lives
+  command = "npm run build"   # how to build it
+  publish = "dist"            # NOTE: relative to base, so just "dist"
 
-# If you use client-side routing (SPA), keep this redirect; harmless if not.
+# Optional but safe for SPAs
 [[redirects]]
   from = "/*"
-  to   = "/index.html"
+  to = "/index.html"
   status = 200
