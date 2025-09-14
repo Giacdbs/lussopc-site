@@ -1,0 +1,55 @@
+Build a responsive one-page static website for Lusso Property Concierge using HTML/CSS/JS (no frameworks). Put everything in a single repo with:
+	•	index.html
+	•	styles.css
+	•	script.js
+	•	/assets/ (placeholder images)
+
+Brand & Design
+	•	Palette (Stone · Sand · Black):
+	•	Sand (background): #F0EDE6
+	•	Stone (body text / secondary): #4B4B4B
+	•	Black (headings/wordmark/buttons): #000000
+	•	Fonts (Google Fonts):
+	•	Headings: Playfair Display
+	•	Body: Inter
+	•	Style: quiet luxury, lots of negative space, rounded corners (12–16px), soft shadows, smooth hover states, subtle scroll reveal.
+	•	Buttons: primary = Black background, Sand text; secondary = transparent with 1px Black border.
+
+Site Structure (one page)
+	1.	Header (sticky)
+	•	Left: wordmark LUSSO (Playfair Display, Black).
+	•	Right: nav links → Home, Services, About, Why Lusso, Contact (smooth scroll).
+	2.	Hero
+	•	Big LUSSO in Black, tagline italic: Effortless living, elevated.
+	•	Full-bleed hero image (neutral, modern interior).
+	•	Primary CTA button: Apply for Membership → scroll to Contact.
+	3.	Intro
+	•	H2: Welcome to Lusso Property Concierge
+	•	Body: “We provide discreet, luxury property and lifestyle management for elite clients. From cleaning and maintenance to removals, waste management, and bespoke concierge requests — Lusso ensures every detail of your home is taken care of with precision and privacy.”
+	•	Side image (bright, airy living room).
+	4.	Services (3 cards in a grid; stack on mobile)
+	•	Property Management — “Luxury cleaning, gardening & meticulous maintenance to keep your home flawless.”
+	•	Lifestyle Services — “Discreet removals & relocations, waste clearance, and new residence setup.”
+	•	Concierge Requests — “Tailored solutions around your lifestyle. No request is too big or too small.”
+	5.	About
+	•	H2: About Lusso
+	•	Body: “At Lusso, we believe true luxury is peace of mind. Backed by years of experience in property & lifestyle services through the Urban Fox Group, we serve a select clientele who demand the very best — with trust, discretion, and exceptional attention to detail.”
+	•	Neutral architectural texture image (stone/marble).
+	6.	Why Lusso (4 pillars, icon + label + small text)
+	•	Discretion — Your privacy is paramount.
+	•	Comprehensive Care — All property & lifestyle needs covered.
+	•	Attention to Detail — Every task handled to the highest standard.
+	•	Trusted Expertise — Part of the Urban Fox Group.
+	7.	Contact / Membership
+	•	H2: Exclusive Service. By Invitation Only.
+	•	Short copy: “Lusso Property Concierge is a private service for clients who expect the highest standard of care. To enquire about membership, complete the form below or contact us directly.”
+	•	Form fields: Full Name (required), Email (required), Phone, Service Required (select: Property Management / Lifestyle Services / Concierge Requests / Other), Message (optional).
+	•	Submit posts to Formspree (use a dummy endpoint placeholder I can replace).
+	•	WhatsApp button (secondary): link using https://wa.me/44XXXXXXXXXX?text=Hi%20Lusso%2C%20I’d%20like%20to%20apply%20for%20membership.
+	•	Below buttons, show email placeholder: concierge@lussopc.com.
+	8.	Footer
+	•	Wordmark LUSSO (Black), tagline Effortless living, elevated. in Stone.
+	•	© 2025 Lusso Property Concierge · Privacy · Terms
+
+Implementation Details
+	•	index.html: semantic sections with IDs: #home, #services, #about, #why, #contact. Include OG meta + favicon link.
